@@ -1,1 +1,2 @@
-# Apolink_V2026
+# Apolink
+Sistema de gestión para cursos y apoderados.

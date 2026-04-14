@@ -1,0 +1,213 @@
+[04-Apr-2025 20:44:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+                        ORDER BY e.fecha DESC' at line 4 in /home/xlikqebq/www.arlegui-it.cl/apolink/gallery/gallery.php:14
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/gallery/gallery.php(14): mysqli->prepare('SELECT e.id, e....')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/gallery/gallery.php on line 14
+[21-Apr-2025 19:01:28 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 7
+[21-Apr-2025 19:01:28 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 8
+[21-Apr-2025 19:01:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')
+                        ORDER BY e.fecha DESC' at line 4 in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:14
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(14): mysqli->prepare('SELECT e.id, e....')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 14
+[21-Apr-2025 19:01:45 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/add_gallery_event.php on line 7
+[21-Apr-2025 19:01:45 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/add_gallery_event.php on line 8
+[25-Apr-2025 21:32:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.galeria_eventos' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:14
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(14): mysqli->prepare('SELECT e.id, e....')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 14
+[28-Apr-2025 13:38:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.galeria_eventos' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:18
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(18): mysqli->prepare('SELECT e.id, e....')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 18
+[28-Apr-2025 13:39:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.galeria' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:18
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(18): mysqli->prepare('SELECT e.id, e....')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 18
+[28-Apr-2025 13:39:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'e.fecha' in 'SELECT' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:18
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(18): mysqli->prepare('SELECT e.id, e....')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 18
+[28-Apr-2025 13:49:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'e.imagen_portada' in 'SELECT' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:18
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(18): mysqli->prepare('SELECT e.id, e....')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 18
+[28-Apr-2025 13:50:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'e.usuario_id' in 'ON' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:18
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(18): mysqli->prepare('SELECT e.id, e....')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 18
+[28-Apr-2025 14:06:21 UTC] PHP Warning:  require(include/conexion.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 4
+[28-Apr-2025 14:06:21 UTC] PHP Warning:  require(include/conexion.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 4
+[28-Apr-2025 14:06:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'include/conexion.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 4
+[28-Apr-2025 14:06:54 UTC] PHP Warning:  require(include/conexion.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 7
+[28-Apr-2025 14:06:54 UTC] PHP Warning:  require(include/conexion.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 7
+[28-Apr-2025 14:06:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'include/conexion.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 7
+[10-May-2025 18:28:01 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:28:01 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:28:01 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:104
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(104): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 104
+[10-May-2025 18:29:03 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:29:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:29:03 UTC] PHP Fatal error:  Uncaught Error: mysqli object is already closed in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php:108
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php(108): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/gallery.php on line 108
+[10-May-2025 18:29:52 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:29:52 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:31:48 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:31:48 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:38:01 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:38:01 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:38:57 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:38:57 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:39:36 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:39:36 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:51:32 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:51:32 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:53:53 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:53:53 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:56:22 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:56:22 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:56:43 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:56:43 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 18:59:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.galeria_eventos' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php:27
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php(27): mysqli->prepare('SELECT e.*, u.n...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 27
+[10-May-2025 19:00:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.galeria' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php:27
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php(27): mysqli->prepare('SELECT e.*, u.n...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 27
+[10-May-2025 19:01:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'e.usuario_id' in 'ON' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php:27
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php(27): mysqli->prepare('SELECT e.*, u.n...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 27
+[10-May-2025 19:06:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'e.usuario_id' in 'ON' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php:27
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php(27): mysqli->prepare('SELECT e.*, u.n...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 27
+[10-May-2025 19:13:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'archivo' in 'SELECT' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php:46
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php(46): mysqli->prepare('SELECT archivo ...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 46
+[10-May-2025 19:15:55 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 80
+[10-May-2025 19:15:55 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 80
+[10-May-2025 19:15:55 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 80
+[10-May-2025 19:35:09 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:35:09 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:36:05 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:36:05 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:36:54 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:36:54 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:37:38 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:37:38 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:38:16 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:38:16 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:38:41 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:38:41 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:40:29 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:40:29 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:41:01 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:41:01 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:43:08 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:43:08 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:43:08 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 395
+[10-May-2025 19:43:08 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 399
+[10-May-2025 19:43:08 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 395
+[10-May-2025 19:43:08 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 399
+[10-May-2025 19:43:08 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 395
+[10-May-2025 19:43:08 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/event_detail.php on line 399
+[10-May-2025 19:43:53 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:43:53 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:45:35 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:45:35 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:46:45 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:46:45 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:46:51 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'archivo' in 'SELECT' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php:16
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php(16): mysqli->prepare('SELECT archivo ...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 16
+[10-May-2025 19:48:26 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 34
+[10-May-2025 19:48:26 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 34
+[10-May-2025 19:48:26 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 34
+[10-May-2025 19:48:26 UTC] PHP Warning:  ZipArchive::close(): Read error: Is a directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 40
+[10-May-2025 19:48:26 UTC] PHP Warning:  filesize(): stat failed for Apolink_Galeria_4.zip in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 45
+[10-May-2025 19:48:26 UTC] PHP Warning:  readfile(Apolink_Galeria_4.zip): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 46
+[10-May-2025 19:48:26 UTC] PHP Warning:  unlink(Apolink_Galeria_4.zip): No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 49
+[10-May-2025 19:48:30 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:48:30 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:48:42 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:48:42 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:48:45 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 34
+[10-May-2025 19:48:45 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 34
+[10-May-2025 19:48:45 UTC] PHP Warning:  Undefined array key "archivo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 34
+[10-May-2025 19:48:45 UTC] PHP Warning:  ZipArchive::close(): Read error: Is a directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 40
+[10-May-2025 19:48:45 UTC] PHP Warning:  filesize(): stat failed for Apolink_Galeria_4.zip in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 45
+[10-May-2025 19:48:45 UTC] PHP Warning:  readfile(Apolink_Galeria_4.zip): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 46
+[10-May-2025 19:48:45 UTC] PHP Warning:  unlink(Apolink_Galeria_4.zip): No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/galeria/descargar_galeria.php on line 49
+[10-May-2025 19:49:45 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:49:45 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:50:29 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:50:29 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:55:53 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:55:53 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:56:03 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 19:56:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 20:22:33 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[10-May-2025 20:22:33 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:01:17 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:01:17 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:02:28 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:02:28 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:03:24 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:03:24 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:04:19 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:04:19 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:04:27 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:04:27 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:04:53 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:04:53 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:05:03 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 03:05:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 20:58:41 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[11-May-2025 20:58:41 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 15:55:56 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 15:55:56 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 16:38:16 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 16:38:16 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 18:59:23 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 18:59:23 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:01:10 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:01:10 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:03:45 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:03:45 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:07:45 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:07:45 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:19:40 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:19:40 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:20:17 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27
+[12-May-2025 19:20:17 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 27

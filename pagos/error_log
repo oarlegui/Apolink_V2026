@@ -1,0 +1,712 @@
+[20-Apr-2025 13:13:19 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 122
+[20-Apr-2025 13:16:22 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 122
+[20-Apr-2025 13:31:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 122
+[20-Apr-2025 13:35:32 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 122
+[20-Apr-2025 13:48:41 UTC] PHP Warning:  move_uploaded_file(../uploads/comprobantes/1234567_1_20250420.pdf): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 85
+[20-Apr-2025 13:48:41 UTC] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpUHEEh1&quot; to &quot;../uploads/comprobantes/1234567_1_20250420.pdf&quot; in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 85
+[20-Apr-2025 13:49:55 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 122
+[20-Apr-2025 14:04:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 126
+[20-Apr-2025 14:04:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 126
+[20-Apr-2025 14:04:48 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 126
+[20-Apr-2025 15:11:17 UTC] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:72
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php(72): mysqli_stmt->bind_param('iis', '1', 3, 'efectivo')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 72
+[20-Apr-2025 15:11:22 UTC] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:72
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php(72): mysqli_stmt->bind_param('ii', '1', 3)
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 72
+[20-Apr-2025 15:11:49 UTC] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:78
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php(78): mysqli_stmt->bind_param('ii', '1', 3)
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 78
+[20-Apr-2025 15:48:18 UTC] PHP Warning:  Undefined array key "student_name" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 269
+[20-Apr-2025 15:48:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 269
+[20-Apr-2025 15:48:18 UTC] PHP Warning:  Undefined array key "course" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 270
+[20-Apr-2025 15:48:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 270
+[20-Apr-2025 15:48:18 UTC] PHP Warning:  Undefined array key "school_name" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 271
+[20-Apr-2025 15:48:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 271
+[20-Apr-2025 15:49:44 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:49:44 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:50:27 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:50:27 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:50:32 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:50:32 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:50:38 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:50:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:50:41 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:50:41 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:52:43 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:52:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:52:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 410
+[20-Apr-2025 15:52:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 410
+[20-Apr-2025 15:52:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 410
+[20-Apr-2025 15:59:06 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:59:06 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 15:59:06 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 411
+[20-Apr-2025 15:59:06 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 411
+[20-Apr-2025 15:59:06 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 411
+[20-Apr-2025 16:03:01 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 16:03:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 358
+[20-Apr-2025 16:03:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 412
+[20-Apr-2025 16:03:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 412
+[20-Apr-2025 16:03:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 412
+[20-Apr-2025 16:04:21 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:04:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:04:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:04:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:04:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:05:34 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:05:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:05:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:05:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:05:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:28 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:06:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:06:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:35 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:06:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:06:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:35 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:58 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:06:58 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 16:06:58 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:58 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 16:06:58 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 18:47:45 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 18:47:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 18:47:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 18:47:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 18:47:45 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 18:48:07 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 18:48:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[20-Apr-2025 18:48:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 18:48:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[20-Apr-2025 18:48:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[21-Apr-2025 01:24:24 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 163
+[21-Apr-2025 01:24:24 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 163
+[21-Apr-2025 01:24:24 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 283
+[21-Apr-2025 01:24:24 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 283
+[21-Apr-2025 01:24:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 283
+[21-Apr-2025 01:24:24 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 284
+[21-Apr-2025 01:24:24 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 284
+[21-Apr-2025 01:24:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 284
+[21-Apr-2025 01:24:24 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 285
+[21-Apr-2025 01:24:24 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 285
+[21-Apr-2025 01:24:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 285
+[21-Apr-2025 01:25:10 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 271
+[21-Apr-2025 01:25:10 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 271
+[21-Apr-2025 01:25:10 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 391
+[21-Apr-2025 01:25:10 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 391
+[21-Apr-2025 01:25:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 391
+[21-Apr-2025 01:25:10 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 392
+[21-Apr-2025 01:25:10 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 392
+[21-Apr-2025 01:25:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 392
+[21-Apr-2025 01:25:10 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 393
+[21-Apr-2025 01:25:10 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 393
+[21-Apr-2025 01:25:10 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 393
+[21-Apr-2025 01:26:03 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 272
+[21-Apr-2025 01:26:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 272
+[21-Apr-2025 01:26:03 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 392
+[21-Apr-2025 01:26:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 392
+[21-Apr-2025 01:26:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 392
+[21-Apr-2025 01:26:03 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 393
+[21-Apr-2025 01:26:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 393
+[21-Apr-2025 01:26:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 393
+[21-Apr-2025 01:26:03 UTC] PHP Warning:  Undefined variable $alumno in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 394
+[21-Apr-2025 01:26:03 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 394
+[21-Apr-2025 01:26:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 394
+[12-May-2025 19:30:53 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:30:53 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:30:53 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:30:53 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:30:53 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:30:53 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:30:53 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:30:53 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:30:53 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:30:53 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:32 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:33:32 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:33:32 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:32 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:32 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:32 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:33:32 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:33:32 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:32 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:32 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:33 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:33:33 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:33:33 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:33 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:33 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:33:33 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:33:33 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:33 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:33:38 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[12-May-2025 19:33:38 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[12-May-2025 19:33:46 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[12-May-2025 19:33:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 360
+[12-May-2025 19:33:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[12-May-2025 19:33:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[12-May-2025 19:33:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 414
+[12-May-2025 19:49:05 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 338
+[12-May-2025 19:49:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 338
+[12-May-2025 19:49:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 392
+[12-May-2025 19:49:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 392
+[12-May-2025 19:49:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 392
+[12-May-2025 19:50:07 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 565
+[12-May-2025 19:50:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 565
+[12-May-2025 19:50:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:50:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:50:07 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:51:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:51:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:51:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:52:11 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:52:11 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:52:11 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[12-May-2025 19:52:51 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:52:51 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:52:51 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:52:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:52:51 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:52:51 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:52:51 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 19:52:51 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:52:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 19:52:51 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:02:05 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 20:02:05 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 20:02:05 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:02:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:02:05 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:02:05 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 20:02:05 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 20:02:05 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:02:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:02:05 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:04:28 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 20:04:28 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 20:04:28 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:04:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:04:28 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:04:28 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 20:04:28 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[12-May-2025 20:04:28 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:04:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[12-May-2025 20:04:28 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 13:19:21 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 13:19:21 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 13:19:21 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 13:19:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 13:19:21 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 13:19:21 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 13:19:21 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 13:19:21 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 13:19:21 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 13:19:21 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 13:19:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[13-May-2025 13:19:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[13-May-2025 13:19:51 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[13-May-2025 14:03:26 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:03:26 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:03:26 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:03:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:03:26 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:03:26 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:03:26 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:03:26 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:03:26 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:03:26 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 595
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "nombre" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:34:40 UTC] PHP Warning:  Undefined array key "curso" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 596
+[13-May-2025 14:37:44 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 15
+[13-May-2025 14:37:44 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 16
+[13-May-2025 14:37:44 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 17
+[13-May-2025 14:37:44 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 18
+[13-May-2025 14:37:44 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 19
+[13-May-2025 15:39:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[13-May-2025 15:39:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[13-May-2025 15:39:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 619
+[14-May-2025 15:23:07 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 15
+[14-May-2025 15:23:07 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 16
+[14-May-2025 15:23:07 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 17
+[14-May-2025 15:23:07 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 18
+[14-May-2025 15:23:07 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 19
+[18-May-2025 03:16:42 UTC] PHP Warning:  require(include/conexion.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 9
+[18-May-2025 03:16:42 UTC] PHP Warning:  require(include/conexion.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 9
+[18-May-2025 03:16:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'include/conexion.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 9
+[18-May-2025 03:17:13 UTC] PHP Warning:  include(include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[18-May-2025 03:17:13 UTC] PHP Warning:  include(include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[18-May-2025 03:17:13 UTC] PHP Warning:  include(): Failed opening 'include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[18-May-2025 03:17:13 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:17:13 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:17:13 UTC] PHP Warning:  include(): Failed opening 'include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:18:13 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:18:13 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:18:13 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:18:13 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:18:13 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:18:13 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:18:13 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:18:13 UTC] PHP Warning:  include(): Failed opening 'include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:18:41 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:18:41 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:18:41 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:18:41 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:18:41 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:18:41 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:18:41 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:18:41 UTC] PHP Warning:  include(): Failed opening 'include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:19:32 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:19:32 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:19:32 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:19:32 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:19:32 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:19:32 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:19:32 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:19:32 UTC] PHP Warning:  include(): Failed opening 'include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 1069
+[18-May-2025 03:24:38 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:24:38 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:24:38 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:24:38 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:24:38 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:24:38 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 951
+[18-May-2025 03:24:38 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 951
+[18-May-2025 03:24:38 UTC] PHP Warning:  include(): Failed opening 'include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 951
+[18-May-2025 03:25:06 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:25:06 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:25:06 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:25:06 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:25:06 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:25:06 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 951
+[18-May-2025 03:25:06 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 951
+[18-May-2025 03:25:06 UTC] PHP Warning:  include(): Failed opening 'include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 951
+[18-May-2025 03:25:37 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:25:37 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:25:37 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:25:37 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:25:37 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:26:02 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:26:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:26:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:26:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:26:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:28:03 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:28:03 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:28:03 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:28:03 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:28:03 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:28:25 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:28:25 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:28:25 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:28:25 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:28:25 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:28:42 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:28:42 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:28:42 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:28:42 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:28:42 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:29:17 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:29:17 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:29:17 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:29:17 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:29:17 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:30:34 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:30:34 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:30:34 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:30:34 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:30:34 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:31:05 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:31:05 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:31:05 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:31:05 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:31:05 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:31:12 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:31:12 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:31:12 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:31:12 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:31:12 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:46:34 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:46:34 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:46:34 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:46:34 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:46:34 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:47:00 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:47:00 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:47:00 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:47:00 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:47:00 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:47:57 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:47:57 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:47:57 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:47:57 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:47:57 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:48:02 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:48:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:48:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:48:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:48:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:48:10 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:48:10 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:48:10 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:48:10 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:48:10 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:51:59 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:51:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:51:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:51:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:51:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:52:02 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:52:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:52:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:52:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:52:02 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:54:28 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:54:28 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:54:28 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:54:28 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:54:28 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:55:17 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:55:17 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:55:17 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:55:17 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:55:17 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:56:44 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:56:44 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:56:44 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:56:44 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:56:44 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:57:23 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:57:23 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:57:23 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:57:23 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:57:23 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:57:26 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:57:26 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:57:26 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:57:26 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:57:26 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:58:42 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:58:42 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:58:42 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:58:42 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:58:42 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:58:59 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:58:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:58:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:58:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:58:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:59:16 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:59:16 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:59:16 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:59:16 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:59:16 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 03:59:24 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 03:59:24 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 03:59:24 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 03:59:24 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 03:59:24 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 04:03:59 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 04:03:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 04:03:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 04:03:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 04:03:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 04:09:59 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 04:09:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 04:09:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 04:09:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 04:09:59 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 04:10:13 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 04:10:13 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 04:10:13 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 04:10:13 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 04:10:13 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 04:10:40 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 04:10:40 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 04:10:40 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 04:10:40 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 04:10:40 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[18-May-2025 04:10:52 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 04:10:52 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 61
+[18-May-2025 04:10:52 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 64
+[18-May-2025 04:10:52 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 90
+[18-May-2025 04:10:52 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 93
+[19-May-2025 17:09:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function log_accion() in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php:167
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 167
+[19-May-2025 22:44:05 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[19-May-2025 22:44:05 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[19-May-2025 22:44:05 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[19-May-2025 22:55:57 UTC] PHP Fatal error:  Cannot redeclare get_assigned_courses() (previously declared in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:6) in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 6
+[19-May-2025 23:04:40 UTC] PHP Fatal error:  Cannot redeclare get_assigned_courses() (previously declared in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:6) in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 6
+[19-May-2025 23:31:07 UTC] PHP Fatal error:  Cannot redeclare get_assigned_courses() (previously declared in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:6) in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 6
+[19-May-2025 23:31:41 UTC] PHP Fatal error:  Cannot redeclare get_assigned_courses() (previously declared in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:6) in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 6
+[19-May-2025 23:35:43 UTC] PHP Fatal error:  Cannot redeclare get_assigned_courses() (previously declared in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:6) in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 6
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "primer_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Warning:  Undefined array key "segundo_apellido" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:50:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 251
+[19-May-2025 23:59:27 UTC] PHP Warning:  Undefined array key "monto" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 135
+[19-May-2025 23:59:27 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 136
+[19-May-2025 23:59:27 UTC] PHP Warning:  Undefined array key "metodo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 137
+[19-May-2025 23:59:27 UTC] PHP Warning:  Undefined array key "observacion" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 138
+[19-May-2025 23:59:27 UTC] PHP Warning:  Undefined array key "numero_comprobante" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 139
+[19-May-2025 23:59:28 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[19-May-2025 23:59:28 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[19-May-2025 23:59:28 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 106
+[20-May-2025 13:06:32 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 14
+[20-May-2025 13:06:32 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 15
+[20-May-2025 13:06:32 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 16
+[20-May-2025 13:06:32 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 17
+[20-May-2025 13:06:32 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 18
+[22-May-2025 23:40:33 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 16
+[22-May-2025 23:40:33 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 17
+[22-May-2025 23:40:33 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 18
+[22-May-2025 23:40:33 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 19
+[22-May-2025 23:40:33 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 20
+[23-May-2025 16:34:19 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 14
+[23-May-2025 16:34:19 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 15
+[23-May-2025 16:34:19 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 16
+[23-May-2025 16:34:19 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 17
+[23-May-2025 16:34:19 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 18
+[23-May-2025 16:46:44 UTC] PHP Warning:  require(../include/seguridad1.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 10
+[23-May-2025 16:46:44 UTC] PHP Warning:  require(../include/seguridad1.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 10
+[23-May-2025 16:46:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../include/seguridad1.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 10
+[23-May-2025 16:47:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function require_login() in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 21
+[23-May-2025 16:47:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function require_rol() in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 22
+[23-May-2025 16:48:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function require_rol() in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 22
+[23-May-2025 16:54:44 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 93
+[23-May-2025 16:54:44 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 93
+[23-May-2025 16:54:44 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 93
+[23-May-2025 16:54:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND s.activo = 1
+                GROUP BY s.id
+                HAVING (s.cu...' at line 6 in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:382
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php(382): mysqli->query('\r\n             ...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 382
+[23-May-2025 16:55:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND s.activo = 1
+                GROUP BY s.id
+                HAVING (s.cu...' at line 6 in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:382
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php(382): mysqli->query('\r\n             ...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 382
+[23-May-2025 16:57:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND s.activo = 1
+                GROUP BY s.id
+                HAVING (s.cu...' at line 6 in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:382
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php(382): mysqli->query('\r\n             ...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 382
+[23-May-2025 16:58:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND s.activo = 1
+                GROUP BY s.id
+                HAVING (s.cu...' at line 6 in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:382
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php(382): mysqli->query('\r\n             ...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 382
+[23-May-2025 17:04:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'AND s.activo = 1
+                GROUP BY s.id
+                HAVING (s.cu...' at line 6 in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:382
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php(382): mysqli->query('\r\n             ...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 382
+[23-May-2025 17:08:09 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 69
+[23-May-2025 17:08:09 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 69
+[23-May-2025 17:08:09 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 69
+[23-May-2025 17:11:55 UTC] PHP Warning:  Undefined variable $pago in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 73
+[23-May-2025 17:11:55 UTC] PHP Warning:  Trying to access array offset on null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 73
+[23-May-2025 17:11:55 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 73
+[23-May-2025 17:14:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_assigned_courses() in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php:163
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos.php on line 163
+[27-May-2025 17:33:35 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 16
+[27-May-2025 17:33:35 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 17
+[27-May-2025 17:33:35 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 18
+[27-May-2025 17:33:35 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 19
+[27-May-2025 17:33:35 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago.php on line 20
+[29-May-2025 20:48:40 UTC] PHP Fatal error:  Cannot redeclare get_assigned_courses() (previously declared in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:6) in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 6
+[30-Jun-2025 19:39:13 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 15
+[30-Jun-2025 20:29:43 UTC] PHP Warning:  include(../include/header.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 158
+[30-Jun-2025 20:29:43 UTC] PHP Warning:  include(../include/header.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 158
+[30-Jun-2025 20:29:43 UTC] PHP Warning:  include(): Failed opening '../include/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 158
+[30-Jun-2025 20:35:34 UTC] PHP Warning:  Undefined variable $curso_id_seleccionado in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/add_pago_tesorero.php on line 180
+[30-Jun-2025 20:38:19 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 14
+[30-Jun-2025 20:42:14 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 14
+[30-Jun-2025 20:44:39 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[30-Jun-2025 20:44:39 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[30-Jun-2025 20:44:39 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[30-Jun-2025 20:44:39 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[01-Jul-2025 17:07:55 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[01-Jul-2025 17:07:55 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[01-Jul-2025 17:07:55 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[01-Jul-2025 17:07:55 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[01-Jul-2025 17:08:26 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[01-Jul-2025 17:08:26 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[01-Jul-2025 17:08:26 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[01-Jul-2025 17:08:26 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[02-Jul-2025 17:52:17 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[02-Jul-2025 17:52:17 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[02-Jul-2025 17:52:17 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[02-Jul-2025 17:52:17 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[04-Jul-2025 13:51:11 UTC] PHP Warning:  Undefined variable $pagos_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 72
+[04-Jul-2025 13:51:11 UTC] PHP Warning:  Undefined variable $pagos_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 75
+[04-Jul-2025 13:51:11 UTC] PHP Warning:  Undefined variable $aportes_extras_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 104
+[04-Jul-2025 13:51:11 UTC] PHP Warning:  Undefined variable $aportes_extras_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 104
+[04-Jul-2025 13:51:11 UTC] PHP Warning:  Undefined variable $servicios_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 131
+[04-Jul-2025 13:51:11 UTC] PHP Warning:  Undefined variable $servicios_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 131
+[04-Jul-2025 13:51:57 UTC] PHP Warning:  Undefined variable $pagos_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 72
+[04-Jul-2025 13:51:57 UTC] PHP Warning:  Undefined variable $pagos_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 75
+[04-Jul-2025 13:51:57 UTC] PHP Warning:  Undefined variable $aportes_extras_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 104
+[04-Jul-2025 13:51:57 UTC] PHP Warning:  Undefined variable $servicios_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 131
+[04-Jul-2025 13:52:04 UTC] PHP Warning:  Undefined variable $pagos_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 72
+[04-Jul-2025 13:52:04 UTC] PHP Warning:  Undefined variable $pagos_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 75
+[04-Jul-2025 13:52:04 UTC] PHP Warning:  Undefined variable $aportes_extras_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 104
+[04-Jul-2025 13:52:04 UTC] PHP Warning:  Undefined variable $servicios_open in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 131
+[04-Jul-2025 17:17:17 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[04-Jul-2025 17:17:17 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[04-Jul-2025 17:17:17 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[04-Jul-2025 17:17:17 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[04-Jul-2025 17:21:13 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[04-Jul-2025 17:21:13 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[04-Jul-2025 17:21:13 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[04-Jul-2025 17:21:13 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[09-Dec-2025 11:55:41 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[09-Dec-2025 11:55:41 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 421
+[09-Dec-2025 11:55:41 UTC] PHP Warning:  Undefined variable $categorias_unicas in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436
+[09-Dec-2025 11:55:41 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/pagos/pagos_tesorero.php on line 436

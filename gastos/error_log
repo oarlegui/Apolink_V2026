@@ -1,0 +1,229 @@
+[13-May-2025 17:39:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 's.primer_apellido AS alumno_apellido1,
+                s.segundo_apellido AS...' at line 8 in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto.php:128
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto.php(128): mysqli->prepare('\r\n            S...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto.php on line 128
+[14-May-2025 17:22:43 UTC] PHP Warning:  include(include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/edit_gasto.php on line 126
+[14-May-2025 17:22:43 UTC] PHP Warning:  include(include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/edit_gasto.php on line 126
+[14-May-2025 17:22:43 UTC] PHP Warning:  include(): Failed opening 'include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/edit_gasto.php on line 126
+[17-May-2025 15:21:45 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[17-May-2025 15:21:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php(87): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[17-May-2025 19:19:12 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[17-May-2025 19:19:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php(87): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[17-May-2025 19:21:36 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[17-May-2025 19:21:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php(87): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[17-May-2025 19:21:41 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 14
+[17-May-2025 19:24:48 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[17-May-2025 19:24:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php(87): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[17-May-2025 19:50:17 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[17-May-2025 19:50:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php(87): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[17-May-2025 19:50:22 UTC] PHP Warning:  require(include/conexion.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 9
+[17-May-2025 19:50:22 UTC] PHP Warning:  require(include/conexion.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 9
+[17-May-2025 19:50:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'include/conexion.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 9
+[17-May-2025 19:51:07 UTC] PHP Warning:  include(include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[17-May-2025 19:51:07 UTC] PHP Warning:  include(include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[17-May-2025 19:51:07 UTC] PHP Warning:  include(): Failed opening 'include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[17-May-2025 19:52:00 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 4
+[17-May-2025 19:52:00 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 52
+[17-May-2025 19:52:39 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 4
+[17-May-2025 19:52:39 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 52
+[17-May-2025 19:53:16 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 14
+[17-May-2025 19:53:16 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 4
+[17-May-2025 19:53:16 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 52
+[17-May-2025 19:53:40 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 4
+[17-May-2025 19:53:40 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 52
+[17-May-2025 19:55:39 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 4
+[17-May-2025 19:55:39 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 52
+[17-May-2025 19:57:13 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[17-May-2025 19:58:36 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[17-May-2025 19:59:42 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[17-May-2025 20:01:07 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[17-May-2025 20:02:10 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[17-May-2025 20:05:17 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[17-May-2025 20:05:42 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[17-May-2025 20:06:42 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[17-May-2025 20:09:15 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[17-May-2025 20:09:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php(87): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[18-May-2025 03:14:04 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[18-May-2025 03:14:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php(87): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[18-May-2025 03:16:04 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 04:05:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto.php(65): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[18-May-2025 04:05:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto.php(65): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[18-May-2025 04:06:02 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto.php(65): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[18-May-2025 04:08:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto.php(65): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[18-May-2025 04:09:00 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[18-May-2025 04:09:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php(87): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[18-May-2025 04:11:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'xlikqebq_apolink.curso_usuario' doesn't exist in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php:15
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php(15): mysqli->prepare('SELECT curso_id...')
+#1 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto.php(65): get_assigned_courses(Object(mysqli), 3, 'tesorero')
+#2 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/get_assigned_courses.php on line 15
+[18-May-2025 04:11:23 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[18-May-2025 04:11:31 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[19-May-2025 20:57:31 UTC] PHP Warning:  Undefined variable $curso_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard.php on line 52
+[23-May-2025 00:59:07 UTC] PHP Warning:  Undefined variable $gastos in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 486
+[23-May-2025 00:59:07 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 486
+[24-May-2025 00:01:35 UTC] PHP Warning:  Undefined array key "curso_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 20
+[24-May-2025 00:59:11 UTC] PHP Warning:  Undefined array key "curso_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 20
+[25-May-2025 15:25:23 UTC] PHP Warning:  Undefined array key "curso_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 20
+[25-May-2025 15:25:52 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[25-May-2025 15:25:52 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[25-May-2025 15:25:52 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[25-May-2025 15:27:00 UTC] PHP Warning:  Undefined array key "curso_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 20
+[25-May-2025 15:27:47 UTC] PHP Warning:  Undefined array key "curso_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 20
+[25-May-2025 15:30:58 UTC] PHP Warning:  Undefined array key "curso_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 20
+[25-May-2025 15:32:54 UTC] PHP Warning:  Undefined array key "curso_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 20
+[27-May-2025 18:56:32 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 74
+[27-May-2025 18:56:32 UTC] PHP Warning:  Undefined array key "monto" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 75
+[27-May-2025 18:56:32 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 76
+[27-May-2025 18:56:32 UTC] PHP Warning:  Undefined array key "metodo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 77
+[27-May-2025 18:56:32 UTC] PHP Warning:  Undefined array key "observacion" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 78
+[27-May-2025 18:56:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'registrado_por' in 'INSERT INTO' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php:81
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php(81): mysqli->prepare('INSERT INTO pag...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 81
+[27-May-2025 18:58:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 4) in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 10
+[27-May-2025 18:58:29 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 80
+[27-May-2025 18:58:29 UTC] PHP Warning:  Undefined array key "monto" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 81
+[27-May-2025 18:58:29 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 82
+[27-May-2025 18:58:29 UTC] PHP Warning:  Undefined array key "metodo" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 83
+[27-May-2025 18:58:29 UTC] PHP Warning:  Undefined array key "observacion" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 84
+[27-May-2025 18:58:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'registrado_por' in 'INSERT INTO' in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php:87
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php(87): mysqli->prepare('INSERT INTO pag...')
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 87
+[27-May-2025 18:59:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active (started from /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 4) in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 10
+[27-May-2025 19:09:10 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[27-May-2025 19:09:10 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[27-May-2025 19:09:10 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[29-May-2025 15:15:41 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard_tesorero.php on line 127
+[29-May-2025 15:16:31 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard_tesorero.php on line 127
+[29-May-2025 15:17:00 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard_tesorero.php on line 127
+[29-May-2025 15:19:58 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard_tesorero.php on line 127
+[29-May-2025 20:07:15 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[29-May-2025 20:07:15 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[29-May-2025 20:07:15 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[29-May-2025 20:07:27 UTC] PHP Warning:  Undefined array key "curso_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 20
+[29-May-2025 20:07:33 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[29-May-2025 20:07:33 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[29-May-2025 20:07:33 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[29-May-2025 20:17:25 UTC] PHP Warning:  Undefined variable $alumno_id in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar_dashboard_tesorero.php on line 127
+[02-Jun-2025 21:29:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'archivo_comprobante' cannot be null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php:121
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php(121): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 121
+[02-Jun-2025 22:13:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'archivo_comprobante' cannot be null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php:125
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php(125): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 125
+[02-Jun-2025 22:24:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'archivo_comprobante' cannot be null in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php:125
+Stack trace:
+#0 /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php(125): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/add_gasto_tesorero.php on line 125
+[02-Jun-2025 22:40:59 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[02-Jun-2025 22:40:59 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[02-Jun-2025 22:40:59 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 18:50:13 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 18:50:13 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 18:50:13 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 19:58:10 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 19:58:10 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 19:58:10 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 20:40:07 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 20:40:07 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[30-Jun-2025 20:40:07 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[01-Jul-2025 17:08:34 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[01-Jul-2025 17:08:34 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/include/sidebar.php on line 4
+[01-Jul-2025 17:09:00 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[01-Jul-2025 17:09:00 UTC] PHP Warning:  include(../include/sidebar_dashboard.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[01-Jul-2025 17:09:00 UTC] PHP Warning:  include(): Failed opening '../include/sidebar_dashboard.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 106
+[01-Jul-2025 18:57:14 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 15
+[01-Jul-2025 18:57:14 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 16
+[01-Jul-2025 18:57:14 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 17
+[01-Jul-2025 18:57:14 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 18
+[01-Jul-2025 18:57:56 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 15
+[01-Jul-2025 18:57:56 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 16
+[01-Jul-2025 18:57:56 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 17
+[01-Jul-2025 18:57:56 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 18
+[01-Jul-2025 19:01:06 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 15
+[01-Jul-2025 19:01:06 UTC] PHP Warning:  Undefined array key "colegio_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 16
+[01-Jul-2025 19:01:06 UTC] PHP Warning:  Undefined array key "rol" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 17
+[01-Jul-2025 19:01:06 UTC] PHP Warning:  Undefined array key "usuario_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 18
+[01-Jul-2025 19:06:01 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 715
+[01-Jul-2025 19:06:01 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 715
+[01-Jul-2025 19:06:01 UTC] PHP Warning:  include(): Failed opening 'include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 715
+[01-Jul-2025 19:06:10 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 715
+[01-Jul-2025 19:06:10 UTC] PHP Warning:  include(include/footer.php): Failed to open stream: No such file or directory in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 715
+[01-Jul-2025 19:06:10 UTC] PHP Warning:  include(): Failed opening 'include/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/ver_gastos.php on line 715
+[04-Jul-2025 17:17:50 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
+[04-Jul-2025 17:21:18 UTC] PHP Warning:  Undefined array key "alumno_id" in /home/xlikqebq/www.arlegui-it.cl/apolink/apolink_v2/ApolinkV2/gastos/gastos.php on line 14
